@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dohrbyndkl1wg"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_j2wen"]
+
+[node name="Player" type="Node3D" unique_id=794051128]
+
+[node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=1376694135]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=374429046]
+shape = SubResource("CapsuleShape3D_j2wen")

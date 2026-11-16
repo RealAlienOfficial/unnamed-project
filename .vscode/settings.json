@@ -1,0 +1,10 @@
+{
+    "workbench.iconTheme": "material-icon-theme",
+    "material-icon-theme.folders.associations": {
+        "scenes": "godot",
+        "prefabs": "godot"
+    },
+    "material-icon-theme.files.associations": {
+        "*.uid": "godot-assets"
+    }
+}

@@ -1,0 +1,5 @@
+# Graphify configuration for Godot project
+language.gd=python
+language.tscn=.yaml
+language.godot=.yaml
+
