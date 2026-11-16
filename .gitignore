@@ -1,3 +1,8 @@
 # Godot 4+ specific ignores
 .godot/
 /android/
+# Editor and AI tool files
+.agents/
+.vscode/
+graphify-out/
+.graphifyrc
