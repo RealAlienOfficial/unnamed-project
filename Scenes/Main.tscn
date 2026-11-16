@@ -1,21 +1,6 @@
 [gd_scene format=3 uid="uid://dqo6ta2khi4pw"]
 
-[sub_resource type="GDScript" id="GDScript_c1w88"]
-script/source = "extends Node3D
-
-
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	LoopThroughIndex()
-
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
-
-func LoopThroughIndex():
-	for i in range(0,5):
-		print(i)"
+[ext_resource type="PackedScene" uid="uid://dohrbyndkl1wg" path="res://Scenes/player.tscn" id="1_r150o"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_r150o"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -30,7 +15,6 @@ sky = SubResource("Sky_idj7w")
 glow_enabled = true
 
 [node name="Main" type="Node3D" unique_id=401168175]
-script = SubResource("GDScript_c1w88")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=495940035]
 environment = SubResource("Environment_kln2b")
@@ -43,3 +27,9 @@ shadow_enabled = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.951767, 0, -9.708496)
 use_collision = true
 size = Vector3(33.239227, 1, 34.856445)
+
+[node name="Player" parent="." unique_id=794051128 instance=ExtResource("1_r150o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.9332123, 1.6536323, 0.06559563)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=348229656]
+transform = Transform3D(0.038933046, 0, 0.9992418, 0, 1, 0, -0.9992418, 0, 0.038933046, 0, 2.9919536, 0.97545815)
