@@ -16,3 +16,6 @@ shape = SubResource("CapsuleShape3D_j2wen")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="CharacterBody3D" unique_id=1435955360]
 mesh = SubResource("CapsuleMesh_j2wen")
+
+[node name="Camera3D" type="Camera3D" parent="CharacterBody3D/MeshInstance3D" unique_id=1800414533]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2255682, 3.075017)
